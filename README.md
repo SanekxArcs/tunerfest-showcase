@@ -113,6 +113,6 @@ OpenLayers and the map tiles load only when someone opens a map. Playlist pages 
 
 ## About
 
-Built by [Oleksandr Dzisiak](https://github.com/SanekxArcs) · [Portfolio](https://o-d.dev)
+Built by [Sanekx Arcs](https://github.com/SanekxArcs) · [Portfolio](https://o-d.dev)
 
-<sub>TunerFest is an unofficial fan project and is not affiliated with Ubisoft or Ivory Tower. Game names, logos and artwork belong to their owners. Text and screenshots © Oleksandr Dzisiak.</sub>
+<sub>TunerFest is an unofficial fan project and is not affiliated with Ubisoft or Ivory Tower. Game names, logos and artwork belong to their owners. Text and screenshots © Sanekx Arcs.</sub>
